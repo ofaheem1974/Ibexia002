@@ -13,3 +13,11 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Local artifacts
+semgrep-results.json
+~$*.xml
+
+# Local artifacts
+semgrep-results.json
+~$*.xml
